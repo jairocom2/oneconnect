@@ -1,0 +1,7 @@
+{
+  "name": "One Connection - Investor Pitch",
+  "description": "A visual and interactive demonstration of the ONE CONNECTION MVP, a recruitment app that connects talent and companies through AI. This pitch version simulates the complete compatibility process.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
